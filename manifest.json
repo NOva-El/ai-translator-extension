@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Simple AI Translator",
+  "version": "1.0",
+  "description": "Translate selected text using AI",
+  "permissions": ["contextMenus", "activeTab", "scripting"],
+  "host_permissions": ["https://api.openai.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
